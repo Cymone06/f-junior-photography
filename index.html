@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F. Junior Photography — Portraits, Film &amp; Studio Hire in Nairobi</title>
+  <meta name="description" content="F. Junior Photography — portrait and brand photography, cinematic video, and a 2,400 sq ft blackout studio in Kilimani, Nairobi. Book by the hour in KSh.">
+  <meta name="theme-color" content="#08080a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="F. Junior Photography — Portraits, Film & Studio Hire">
+  <meta property="og:description" content="Nairobi-based portrait and brand photography, cinematic film, and a 2,400 sq ft blackout studio you can book by the hour.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2308080a'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23e3b672' stroke-width='6'/%3E%3Ccircle cx='50' cy='50' r='7' fill='%23e3b672'/%3E%3C/svg%3E">
+  <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.164.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top">F. JUNIOR<span>PHOTOGRAPHY</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#studio">Studio</a>
+      <a href="#sessions">Sessions</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#book">Book</a>
+    </nav>
+    <a class="btn btn-ghost nav-cta" href="#book">Book a session</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- ── Hero ───────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="scene" id="scene" aria-label="Interactive 3D view of the studio" role="img"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Photography · Film · Studio · Nairobi</p>
+          <h1>Stories,<br><em>lit with intention.</em></h1>
+          <p class="lede">Nairobi-based portrait &amp; brand photography, cinematic film, and a 2,400 sq ft blackout studio in Kilimani — all under one roof.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#book">Book a session <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="btn btn-line" href="#studio">Tour the studio</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt data-count="10" data-suffix=" yrs">10 yrs</dt><dd>behind the lens</dd></div>
+            <div><dt data-count="500" data-suffix="+">500+</dt><dd>sessions delivered</dd></div>
+            <div><dt data-count="2400" data-format="comma">2,400</dt><dd>sq ft daylight studio</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <figure class="hero-frame" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1632765854612-9b02b6ec2b15?auto=format&fit=crop&w=520&q=80" alt="" loading="eager">
+        <figcaption><span>Frame 024</span><b>Nairobi, 2026</b></figcaption>
+      </figure>
+
+      <div class="scene-ui">
+        <span class="live-chip"><i aria-hidden="true"></i> Live studio · drag to look around</span>
+        <div class="scene-controls">
+          <div class="mode-switch" role="group" aria-label="Studio lighting">
+            <button type="button" data-mode="blackout" class="is-active" aria-pressed="true">Blackout</button>
+            <button type="button" data-mode="daylight" aria-pressed="false">Daylight</button>
+          </div>
+          <button class="scene-reset" id="sceneReset" type="button">Reset view</button>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#studio"><span aria-hidden="true"></span>Scroll</a>
+    </section>
+
+    <!-- ── Marquee ────────────────────────────────────────── -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Editorial portraiture</span><i>✳</i>
+        <span>Brand films</span><i>✳</i>
+        <span>Studio hire</span><i>✳</i>
+        <span>Campaign photography</span><i>✳</i>
+        <span>Music videos</span><i>✳</i>
+        <span>Daylight &amp; blackout</span><i>✳</i>
+        <span>Editorial portraiture</span><i>✳</i>
+        <span>Brand films</span><i>✳</i>
+        <span>Studio hire</span><i>✳</i>
+        <span>Campaign photography</span><i>✳</i>
+        <span>Music videos</span><i>✳</i>
+        <span>Daylight &amp; blackout</span><i>✳</i>
+      </div>
+    </div>
+
+    <!-- ── Studio ─────────────────────────────────────────── -->
+    <section class="section studio" id="studio">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>The space</p>
+          <h2>A studio built like a set,<br><em>not just a room.</em></h2>
+        </div>
+
+        <div class="studio-grid">
+          <div class="studio-copy reveal">
+            <p class="lede">Twelve-foot ceilings, a wrapped infinity cove and blackout blinds that turn a Nairobi afternoon into midnight. Shoot daylight, shape it, or remove it entirely.</p>
+            <p class="muted">The studio sits on the ground floor of our Kilimani space with a full load-in door, secure drive-up parking and a separate styling room. Lights, stands and modifiers are included with every hire — and a studio manager is on hand to help you rig.</p>
+
+            <ul class="amenities">
+              <li><span>01</span>24 ft wrapped infinity cove</li>
+              <li><span>02</span>12 ft ceilings · full blackout</li>
+              <li><span>03</span>Profoto &amp; Aputure lighting</li>
+              <li><span>04</span>Private hair &amp; makeup room</li>
+              <li><span>05</span>Secure drive-up load-in</li>
+              <li><span>06</span>Kitchenette, styling rails, Wi-Fi</li>
+            </ul>
+          </div>
+
+          <aside class="spec-card reveal">
+            <div class="spec-top">
+              <div>
+                <p class="spec-label">Studio hire</p>
+                <p class="spec-price">KSh 4,000<span>/hour</span></p>
+              </div>
+              <span class="spec-badge">Open 6 days</span>
+            </div>
+            <ul class="spec-list">
+              <li><span>Floor area</span><b>2,400 sq ft</b></li>
+              <li><span>Ceiling</span><b>12 ft · blackout</b></li>
+              <li><span>Power</span><b>3-phase · 63A</b></li>
+              <li><span>Lighting</span><b>Profoto + Aputure</b></li>
+              <li><span>Included</span><b>Studio manager, 2 assistants</b></li>
+            </ul>
+            <div class="spec-foot">
+              <p>Mon – Sat · 08:00 – 20:00<br>Sunday by arrangement</p>
+              <a href="#book" class="text-link">Reserve the space <span aria-hidden="true">↗</span></a>
+            </div>
+          </aside>
+        </div>
+
+        <div class="studio-gallery">
+          <figure class="studio-photo reveal">
+            <img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=1000&q=80" alt="Wide studio setup with softboxes, a white cove and lighting stands" loading="lazy">
+            <figcaption><span>01</span><b>The cove</b></figcaption>
+          </figure>
+          <figure class="studio-photo reveal">
+            <img src="https://images.unsplash.com/photo-1527011046414-4781f1f94f8c?auto=format&fit=crop&w=800&q=80" alt="Studio corner with plants, a softbox and a stool against a white wall" loading="lazy">
+            <figcaption><span>02</span><b>The light</b></figcaption>
+          </figure>
+          <figure class="studio-photo reveal">
+            <img src="https://images.unsplash.com/photo-1647647639098-8014e2a1c6df?auto=format&fit=crop&w=900&q=80" alt="Photographer holding a flash on a studio set" loading="lazy">
+            <figcaption><span>03</span><b>On set</b></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Sessions ───────────────────────────────────────── -->
+    <section class="section sessions" id="sessions">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>What we make</p>
+            <h2>Sessions,<br><em>made simple.</em></h2>
+          </div>
+          <p class="section-note">Every booking includes a pre-shoot call, a shared moodboard and a private online gallery. Starting prices in Kenyan shillings — tweak hours, images and extras to suit your budget.</p>
+        </div>
+
+        <div class="session-grid">
+          <article class="session-card is-featured reveal">
+            <div class="session-media">
+              <img src="https://images.unsplash.com/photo-1527203561188-dae1bc1a417f?auto=format&fit=crop&w=900&q=80" alt="Profile portrait of a woman with a long braid against a mustard backdrop" loading="lazy">
+              <div class="session-top">
+                <span class="session-num">01</span>
+                <span class="session-tag">Most booked</span>
+              </div>
+            </div>
+            <h3>Photography</h3>
+            <p class="session-desc">Editorial portraits, brand campaigns and family sessions — lit with care and finished by hand.</p>
+            <p class="session-price"><small>from</small> KSh 15,000<span> / 2 hrs</span></p>
+            <ul class="session-list">
+              <li>2-hour studio session</li>
+              <li>25 hand-retouched images</li>
+              <li>Online gallery + print store</li>
+              <li>Extra hours KSh 4,000 each</li>
+            </ul>
+            <button class="btn btn-block btn-line choose-session" type="button" data-session="photo">Book photography</button>
+          </article>
+
+          <article class="session-card reveal">
+            <div class="session-media">
+              <img src="https://images.unsplash.com/photo-1601506521937-0121a7fc2a6b?auto=format&fit=crop&w=900&q=80" alt="Video shoot with a camera rig, performer and neon lighting" loading="lazy">
+              <div class="session-top">
+                <span class="session-num">02</span>
+                <span class="session-tag is-ghost">Film</span>
+              </div>
+            </div>
+            <h3>Videography</h3>
+            <p class="session-desc">Cinematic brand films, product stories and social cutdowns, shot on full-frame and lit for mood.</p>
+            <p class="session-price"><small>from</small> KSh 30,000<span> / 3 hrs</span></p>
+            <ul class="session-list">
+              <li>3-hour shoot with director</li>
+              <li>60-second hero film, 4K</li>
+              <li>Three vertical social cuts</li>
+              <li>Extra hours KSh 4,000 each</li>
+            </ul>
+            <button class="btn btn-block btn-line choose-session" type="button" data-session="video">Book videography</button>
+          </article>
+
+          <article class="session-card reveal">
+            <div class="session-media">
+              <img src="https://images.unsplash.com/photo-1768818928341-3b31b8965c6d?auto=format&fit=crop&w=900&q=80" alt="Empty photography studio with softboxes, a chair and a backdrop" loading="lazy">
+              <div class="session-top">
+                <span class="session-num">03</span>
+                <span class="session-tag is-ghost">By the hour</span>
+              </div>
+            </div>
+            <h3>Studio hire</h3>
+            <p class="session-desc">The whole space, the lights and a manager — for photographers and crews who bring their own vision.</p>
+            <p class="session-price"><small>from</small> KSh 4,000<span> / hr</span></p>
+            <ul class="session-list">
+              <li>2-hour minimum hire</li>
+              <li>Full lighting kit included</li>
+              <li>Styling room &amp; load-in</li>
+              <li>Extra hours billed hourly</li>
+            </ul>
+            <button class="btn btn-block btn-line choose-session" type="button" data-session="studio">Reserve the studio</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Work ───────────────────────────────────────────── -->
+    <section class="section portfolio" id="work">
+      <div class="container">
+        <div class="section-head split reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>Selected work</p>
+            <h2>Recent frames,<br><em>no filter.</em></h2>
+          </div>
+          <p class="section-note">A handful of frames from the last season — portraits, products and moving pictures, all made in-house.</p>
+        </div>
+
+        <div class="work-grid">
+          <figure class="work work-a reveal">
+            <div class="work-art art-1">
+              <img src="https://images.unsplash.com/photo-1589156191108-c762ff4b96ab?auto=format&fit=crop&w=1000&q=80" alt="Fashion portrait of a woman with an afro against a red and grey backdrop" loading="lazy">
+            </div>
+            <figcaption><span>Editorial</span><h3>Njeri, in colour</h3></figcaption>
+          </figure>
+          <figure class="work work-b reveal">
+            <div class="work-art art-2">
+              <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1100&q=80" alt="Studio portrait of a woman in a patterned top and white collar against a red backdrop" loading="lazy">
+            </div>
+            <figcaption><span>Campaign</span><h3>Achieng, studio</h3></figcaption>
+          </figure>
+          <figure class="work work-c reveal">
+            <div class="work-art art-3">
+              <img src="https://images.unsplash.com/photo-1605980776566-0486c3ac7617?auto=format&fit=crop&w=900&q=80" alt="Studio portrait of a man in a black turtleneck against a grey backdrop" loading="lazy">
+            </div>
+            <figcaption><span>Portrait</span><h3>Quiet confidence</h3></figcaption>
+          </figure>
+          <figure class="work work-d reveal">
+            <div class="work-art art-4">
+              <img src="https://images.unsplash.com/photo-1658497738106-865f4f26f500?auto=format&fit=crop&w=1100&q=80" alt="Portrait of a woman with long braids against a soft blue backdrop" loading="lazy">
+            </div>
+            <figcaption><span>Beauty</span><h3>Skin &amp; light</h3></figcaption>
+          </figure>
+          <figure class="work work-e reveal">
+            <div class="work-art art-5">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80" alt="Product photograph of a wristwatch on a clean backdrop" loading="lazy">
+            </div>
+            <figcaption><span>Product</span><h3>Object study, no. 04</h3></figcaption>
+          </figure>
+          <figure class="work work-f reveal">
+            <div class="work-art art-6">
+              <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="Photographer shooting from a mountain ridge at dawn" loading="lazy">
+            </div>
+            <figcaption><span>Personal</span><h3>Field notes, 2025</h3></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── About ───────────────────────────────────────────── -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <figure class="about-photo">
+            <img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?auto=format&fit=crop&w=900&q=80" alt="Francis Junior, photographer and founder, holding a camera" loading="lazy">
+          </figure>
+          <div class="about-badge">
+            <b>10+</b>
+            <span>years<br>behind the lens</span>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>The photographer</p>
+          <h2>Hi, I'm Francis.<br><em>I chase good light.</em></h2>
+          <p class="lede">I'm a portrait and commercial photographer based in Nairobi. For the last decade I've been making images that feel like the people in them — honest, a little cinematic, never over-posed.</p>
+          <p class="muted">I built F. Junior Photography around a simple idea: a calm room, the right light and enough time to get it right. That's why the studio is part of the service, not an afterthought. When I'm not shooting, I'm teaching lighting workshops or hunting down the city's best mandazi.</p>
+
+          <ul class="about-list">
+            <li>Portraits &amp; editorial</li>
+            <li>Brand campaigns</li>
+            <li>Film &amp; motion</li>
+            <li>Studio production</li>
+          </ul>
+
+          <p class="signature" aria-label="Francis Junior signature">Francis Junior</p>
+          <a href="#book" class="text-link">Book a session <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Booking ────────────────────────────────────────── -->
+    <section class="section booking" id="book">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Availability</p>
+          <h2>Book your<br><em>session.</em></h2>
+          <p class="section-sub">Pick a session, a date and the extras you need. You'll get an instant confirmation and a 30% deposit link by email — M-Pesa or card.</p>
+        </div>
+
+        <div class="booking-shell reveal">
+          <div class="booking-main">
+            <ol class="stepper" id="stepper">
+              <li class="is-active" data-step="1"><span>01</span>Session</li>
+              <li data-step="2"><span>02</span>Date &amp; time</li>
+              <li data-step="3"><span>03</span>Extras</li>
+              <li data-step="4"><span>04</span>Review</li>
+            </ol>
+
+            <div class="steps">
+              <div class="step-pane is-active" data-pane="1">
+                <h3 class="step-title">What are we making?</h3>
+                <div class="choice-grid" id="sessionChoices"></div>
+                <div class="hours-box" id="hoursBox" hidden>
+                  <div>
+                    <p>Rental hours</p>
+                    <p class="muted">Minimum 2 hours. Includes studio manager.</p>
+                  </div>
+                  <div class="hours-ctrl">
+                    <button type="button" data-hours="-1" aria-label="Fewer hours">−</button>
+                    <output id="hoursOut" aria-live="polite">2</output>
+                    <button type="button" data-hours="1" aria-label="More hours">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="step-pane" data-pane="2">
+                <h3 class="step-title">Choose a date &amp; time</h3>
+                <div class="calendar">
+                  <div class="cal-head">
+                    <button type="button" id="calPrev" aria-label="Previous month">‹</button>
+                    <p id="calLabel">Month</p>
+                    <button type="button" id="calNext" aria-label="Next month">›</button>
+                  </div>
+                  <div class="cal-weekdays" aria-hidden="true">
+                    <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+                  </div>
+                  <div class="cal-days" id="calDays"></div>
+                  <p class="cal-note">Sundays are by arrangement. Dates in grey are already booked.</p>
+                </div>
+
+                <div class="slots">
+                  <div class="slots-head">
+                    <p>Available times</p>
+                    <span id="slotsHint">Select a date first</span>
+                  </div>
+                  <div class="slot-grid" id="slotGrid"></div>
+                </div>
+              </div>
+
+              <div class="step-pane" data-pane="3">
+                <h3 class="step-title">Make it yours</h3>
+                <div class="addons" id="addons"></div>
+
+                <h4 class="sub-title">Your details</h4>
+                <div class="field-grid">
+                  <label>Full name<input id="name" name="name" type="text" autocomplete="name" placeholder="Wanjiku Kamau"></label>
+                  <label>Email<input id="email" name="email" type="email" autocomplete="email" placeholder="wanjiku@studio.co.ke"></label>
+                  <label><span class="field-label">Phone <span class="opt">(optional)</span></span><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+254 712 345 678"></label>
+                  <label class="span-2">Notes about your shoot<textarea id="notes" name="notes" rows="3" placeholder="Mood, references, crew size, anything we should know."></textarea></label>
+                </div>
+              </div>
+
+              <div class="step-pane" data-pane="4">
+                <h3 class="step-title">Almost there</h3>
+                <div id="review" class="review"></div>
+              </div>
+            </div>
+
+            <div class="booking-foot">
+              <button class="btn btn-line" id="backBtn" type="button" disabled>Back</button>
+              <p class="foot-note" id="footNote">No payment now — a 30% deposit holds your date. Ask us to split the balance.</p>
+              <button class="btn btn-gold" id="nextBtn" type="button" disabled>Choose a session</button>
+            </div>
+          </div>
+
+          <aside class="booking-summary" aria-label="Booking summary">
+            <p class="summary-eyebrow">Your booking</p>
+            <h3 id="sumTitle">Nothing selected yet</h3>
+            <div class="summary-lines" id="sumLines"></div>
+            <div class="summary-total">
+              <p>Total <span id="sumTotal">KSh 0</span></p>
+              <p class="deposit">Deposit today <span id="sumDeposit">KSh 0</span></p>
+            </div>
+            <div class="summary-meta">
+              <span>30% deposit</span>
+              <span>Free reschedule 72h</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Footer ───────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cta reveal">
+        <h2>Let's make<br><em>something worth keeping.</em></h2>
+        <a href="mailto:hello@fjuniorphotography.co.ke" class="btn btn-gold">hello@fjuniorphotography.co.ke</a>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <p class="brand">F. JUNIOR<span>PHOTOGRAPHY</span></p>
+          <p class="footer-blurb">Portrait and brand photography, film, and a blackout studio in Kilimani for people who care how things look.</p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p>Studio 4, 14 Ring Road<br>Kilimani, Nairobi<br>Kenya</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>Mon – Sat · 08:00 – 20:00<br>Sunday by arrangement<br>Studio hire from KSh 4,000/hr</p>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <ul class="footer-links">
+            <li><a href="#work">Instagram</a></li>
+            <li><a href="#work">Vimeo</a></li>
+            <li><a href="#work">Pinterest</a></li>
+            <li><a href="mailto:hello@fjuniorphotography.co.ke">Email us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <p>© <span id="year">2026</span> F. Junior Photography. Concept mockup.</p>
+        <p><a href="#top">Privacy</a> · <a href="#top">Terms</a> · <a href="#top">Back to top ↑</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Confirmation modal ───────────────────────────────── -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card">
+      <div class="modal-check" aria-hidden="true">✓</div>
+      <p class="eyebrow">Booking requested</p>
+      <h2 id="modalTitle">You're on the calendar.</h2>
+      <p class="modal-copy" id="modalCopy">We've held your slot and sent a deposit link to your inbox.</p>
+      <div class="modal-code"><span>Reference</span><b id="modalCode">FJ-2026-0000</b></div>
+      <dl class="modal-details" id="modalDetails"></dl>
+      <div class="modal-actions">
+        <button class="btn btn-gold" id="icsBtn" type="button">Add to calendar</button>
+        <button class="btn btn-line" type="button" data-close>Done</button>
+      </div>
+      <p class="modal-note">Demo only — no email is sent and no payment is taken. Deposit link would go to <span id="modalEmail">you</span>.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="studio3d.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
